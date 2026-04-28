@@ -1,0 +1,7 @@
+flet 
+fastapi 
+uvicorn 
+requests 
+python-dotenv 
+httpx 
+spotipy
